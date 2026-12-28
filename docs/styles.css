@@ -84,7 +84,7 @@ svg { display: block; width: 24px; height: 24px; fill: none; stroke: currentColo
 .hero { display: grid; grid-template-columns: .85fr 1.3fr; align-items: center; gap: 40px; padding-block: 72px 48px; }
 .hero .eyebrow { display: flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: .03em; }
 .status-dot { flex: 0 0 6px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px #cf441010; }
-.hero h1 { margin-top: 23px; font-size: clamp(36px, 3.6vw, 46px); line-height: 1.22; }
+.hero h1 { margin-top: 23px; font-size: clamp(45px, 4.7vw, 65px); line-height: 1.22; }
 .hero-description { max-width: 410px; margin-top: 24px; font-size: 16px; line-height: 1.9; color: var(--muted); }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 30px; }
 .hero-meta { display: flex; flex-wrap: wrap; gap: 7px 14px; margin-top: 20px; color: var(--muted); font-size: 12px; }
@@ -303,7 +303,7 @@ tbody tr:last-child > * { border-bottom: 0; }
 @media (max-width: 1100px) {
   .shell { width: calc(100% - 64px); }
   .hero { gap: 28px; grid-template-columns: .9fr 1.1fr; padding-top: 56px; }
-  .hero h1 { font-size: 38px; }
+  .hero h1 { font-size: 49px; }
   .hero-actions { gap: 14px; }
   .hero-actions .text-link { font-size: 13px; }
   .hero-description { font-size: 15px; }
@@ -323,7 +323,7 @@ tbody tr:last-child > * { border-bottom: 0; }
   .nav-links { gap: 22px; font-size: 13px; }
   .hero { display: block; text-align: center; padding-top: 54px; }
   .hero .eyebrow, .hero-actions, .hero-meta { justify-content: center; }
-  .hero h1 { font-size: 42px; }
+  .hero h1 { font-size: 61px; }
   .hero-description { max-width: 490px; margin-inline: auto; }
   .hero-visual { max-width: 760px; margin: 36px auto 0; text-align: left; }
   .hero-visual .screenshot { padding: 16px 12px 0; }
@@ -373,7 +373,7 @@ tbody tr:last-child > * { border-bottom: 0; }
   .mobile-menu summary { width: 44px; height: 44px; }
   .hero { padding-block: 40px 28px; }
   .hero .eyebrow { font-size: 10px; }
-  .hero h1 { margin-top: 22px; font-size: clamp(32px, 8vw, 38px); letter-spacing: -.05em; }
+  .hero h1 { margin-top: 22px; font-size: clamp(43px, 10.5vw, 60px); letter-spacing: -.05em; }
   .hero-description { max-width: 410px; margin-top: 20px; font-size: 14px; }
   .hero-actions { margin-top: 24px; gap: 17px; }
   .hero-actions .button { min-height: 48px; padding-inline: 17px; font-size: 13px; }
