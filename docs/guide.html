@@ -13,13 +13,13 @@
   <meta property="og:title" content="使用指南 · 维简 Studio">
   <meta property="og:description" content="从下载安装、HID 连接到 CSV 记录，逐步上手维简 Studio；另附 K2 PD 与线阻、表盘写入、连接排查和日志反馈步骤。">
   <meta property="og:url" content="https://andyshenjx.github.io/WITRN-Studio-Mac/guide.html">
-  <meta property="og:image" content="https://andyshenjx.github.io/WITRN-Studio-Mac/assets/app-overview.png">
+  <meta property="og:image" content="https://andyshenjx.github.io/WITRN-Studio-Mac/assets/app-overview-311.png">
   <meta property="og:image:alt" content="维简 Studio 的电压、电流与功率曲线界面">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/app-icon.png">
   <link rel="apple-touch-icon" href="assets/app-icon.png">
-  <link rel="stylesheet" href="styles.css?v=3.3.0-layout-20261103">
-  <script src="site.js?v=3.3.0-layout-20261103" defer></script>
+  <link rel="stylesheet" href="styles.css?v=shared-layout-20261103">
+  <script src="site.js?v=shared-layout-20261103" defer></script>
   <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-EDCEBKFG3F"></script>
   <script>
@@ -65,14 +65,14 @@
     </nav>
   </header>
   <main id="main">
-<section class="page-heading shell"><p class="eyebrow">使用指南 / 3.3.0</p><h1>从第一次连接，<br>到第一份测量记录。</h1><p class="page-intro">准备一根 USB 数据线，确认设备型号，然后按步骤开始。协议、线阻与个性化操作放在后面的独立章节。</p><div class="page-meta"><span class="tag">macOS 14+</span><span class="tag">Apple Silicon 下载包</span><a class="tag" href="compatibility.html">先确认设备兼容性 ↗</a></div></section>
+<section class="page-heading shell"><p class="eyebrow">使用指南 / 3.11.0</p><h1>从第一次连接，<br>到第一份测量记录。</h1><p class="page-intro">准备一根 USB 数据线，确认设备型号，然后按步骤开始。协议、线阻与个性化操作放在后面的独立章节。</p><div class="page-meta"><span class="tag">macOS 14+</span><span class="tag">Apple Silicon / Intel</span><a class="tag" href="compatibility.html">先确认设备兼容性 ↗</a></div></section>
     <div class="page-layout shell">
       <aside class="page-sidebar"><nav class="page-toc" aria-label="本页目录"><p class="toc-label">本页目录</p><a href="#install"><span>01</span>下载与安装</a><a href="#connect"><span>02</span>连接功率表</a><a href="#recording"><span>03</span>观察与记录</a><a href="#k2"><span>04</span>K2 协议与线阻</a><a href="#personalization"><span>05</span>表盘与维护</a><a href="#troubleshooting"><span>06</span>排查与反馈</a></nav><a class="sidebar-help" href="compatibility.html">先确认设备兼容性 <span aria-hidden="true">↗</span></a></aside>
       <div class="page-content prose">
         <section class="guide-section" id="install" data-toc-section aria-labelledby="install-title">
           <p class="section-kicker">01 / 下载与安装</p><h2 id="install-title">先准备好你的 Mac。</h2>
-          <ol class="numbered-steps"><li><strong>核对设备和版本</strong>先在<a href="compatibility.html">兼容性页面</a>确认型号范围，再查看 <a href="https://github.com/Andyshenjx/WITRN-Studio-Mac/releases">GitHub Releases</a> 中对应发行版的功能说明。</li><li><strong>下载并放入「应用程序」</strong>下载 Mac 应用包，解压后把 App 放入「应用程序」文件夹。当前下载面向 macOS 14+、Apple Silicon；Intel Mac 请参阅<a href="https://github.com/Andyshenjx/WITRN-Studio-Mac">源码说明</a>。</li><li><strong>打开应用</strong>如系统阻止打开，先确认下载来源，再按 macOS 提示到「系统设置 → 隐私与安全性」中处理。</li></ol>
-          <p class="notice">网站介绍的是 3.3.0 功能范围。历史下载包可能使用旧名称或尚未包含新增功能，以实际发行版说明为准。</p>
+          <ol class="numbered-steps"><li><strong>核对设备和版本</strong>先在<a href="compatibility.html">兼容性页面</a>确认型号范围，再查看 <a href="https://github.com/Andyshenjx/WITRN-Studio-Mac/releases">GitHub Releases</a> 中对应发行版的功能说明。</li><li><strong>下载并放入「应用程序」</strong>下载 Mac 应用包，解压后把 App 放入「应用程序」文件夹。3.11.0 支持搭载 Apple 芯片或 Intel 处理器的 Mac，需 macOS 14 或更新版本。</li><li><strong>打开应用</strong>如系统阻止打开，先确认下载来源，再按 macOS 提示到「系统设置 → 隐私与安全性」中处理。</li></ol>
+          <p class="notice">网站介绍的是 3.11.0 功能范围。历史下载包可能使用旧名称或尚未包含新增功能，以实际发行版说明为准。</p>
         </section>
 
         <section class="guide-section" id="connect" data-toc-section aria-labelledby="connect-title">
@@ -135,7 +135,7 @@
     <p class="legal">独立第三方项目，与 WITRN / 维简官方无关联，未获其授权、认可或背书。相关商标与标识归各自权利人所有。软件按「原样」提供，功能和兼容性以具体版本说明为准。</p>
   </footer>
   <dialog class="lightbox" aria-labelledby="lightbox-caption">
-    <div class="lightbox-toolbar"><p id="lightbox-caption">应用截图</p><div class="lightbox-actions"><a class="lightbox-original" href="assets/app-overview.png" target="_blank" rel="noopener noreferrer">查看原图 ↗</a><button class="lightbox-close" type="button" aria-label="关闭放大图片">关闭 <span aria-hidden="true">×</span></button></div></div>
+    <div class="lightbox-toolbar"><p id="lightbox-caption">应用截图</p><div class="lightbox-actions"><a class="lightbox-original" href="assets/app-overview-311.png" target="_blank" rel="noopener noreferrer">查看原图 ↗</a><button class="lightbox-close" type="button" aria-label="关闭放大图片">关闭 <span aria-hidden="true">×</span></button></div></div>
     <div class="lightbox-content"><img alt=""></div>
   </dialog>
 </body>
