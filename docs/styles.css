@@ -512,3 +512,6 @@ tbody tr:last-child > * { border-bottom: 0; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+.hero h1 .accent { display: block; }
+.hero-capabilities { display: block; margin-top: 20px; font-size: clamp(18px, 1.55vw, 23px); line-height: 1.55; letter-spacing: normal; text-wrap: pretty; }

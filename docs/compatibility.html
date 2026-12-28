@@ -35,10 +35,11 @@
   "name": "维简 Studio",
   "alternateName": "WITRN Studio Mac",
   "operatingSystem": "macOS 14+",
+  "softwareVersion": "3.11.0",
   "applicationCategory": "UtilitiesApplication",
   "url": "https://andyshenjx.github.io/WITRN-Studio-Mac/",
   "downloadUrl": "https://github.com/Andyshenjx/WITRN-Studio-Mac/releases",
-  "description": "WITRN USB 功率表的第三方原生 macOS 上位机，提供测量曲线、CSV 记录与分析、K2 USB PD 抓包及个性化编辑。",
+  "description": "维简 Studio 3.11.0 是 WITRN USB 功率表的第三方 Mac 上位机，支持 Apple Silicon 和 Intel Mac（macOS 14+）。连接 WITRN K2 后，可进行 DFU 固件升级、更换开机图、管理和写入虚拟 E-Marker（E-Mark）配置。",
   "author": {
     "@type": "Person",
     "name": "Andyshenjx",
@@ -78,7 +79,7 @@
           <table class="compatibility-table"><caption class="visually-hidden">19 款 WITRN 型号的测量、PD、个性化及维护能力与适配状态</caption>
             <thead><tr><th scope="col">设备型号</th><th scope="col">测量 / CSV</th><th scope="col">PD / 线阻</th><th scope="col">表盘 / 开机图</th><th scope="col">固件 / E-Marker</th><th scope="col">适配状态</th></tr></thead>
             <tbody><tr data-family="K2" data-models="K2" data-note="线阻读取要求固件 5.5–5.8。表盘、开机图及维护操作须确认 K2 DFU 身份。" data-guide="k2">
-      <th scope="row">K2</th><td>曲线与 CSV</td><td>PD 抓包 / 线阻</td><td>表盘 / 开机图</td><td>固件 / 虚拟 E-Marker</td><td><span class="status ">已有测量适配；新增维护待验证</span></td>
+      <th scope="row">K2</th><td>曲线与 CSV</td><td>PD 抓包 / 线阻</td><td>表盘编辑 / 开机图更换</td><td>DFU 固件升级 / 虚拟 E-Marker 读写</td><td><span class="status ">单台 K2 验证，固件刷写仅测过 5.8</span></td>
     </tr>
 <tr data-family="C4 / C5 系列" data-models="C4,C4L,C5" data-note="表盘要求固件 3.0 起，背景与参数分别写入，并确认 C4 / C5 的 DFU 身份。不提供 K2 维护功能。" data-guide="personalization">
       <th scope="row">C4 / C4L / C5</th><td>共同协议 · 曲线与 CSV</td><td>未适配</td><td>表盘背景 / 布局</td><td>未适配</td><td><span class="status status-pending">待实机验证</span></td>

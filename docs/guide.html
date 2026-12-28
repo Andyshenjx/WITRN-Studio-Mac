@@ -35,10 +35,11 @@
   "name": "维简 Studio",
   "alternateName": "WITRN Studio Mac",
   "operatingSystem": "macOS 14+",
+  "softwareVersion": "3.11.0",
   "applicationCategory": "UtilitiesApplication",
   "url": "https://andyshenjx.github.io/WITRN-Studio-Mac/",
   "downloadUrl": "https://github.com/Andyshenjx/WITRN-Studio-Mac/releases",
-  "description": "WITRN USB 功率表的第三方原生 macOS 上位机，提供测量曲线、CSV 记录与分析、K2 USB PD 抓包及个性化编辑。",
+  "description": "维简 Studio 3.11.0 是 WITRN USB 功率表的第三方 Mac 上位机，支持 Apple Silicon 和 Intel Mac（macOS 14+）。连接 WITRN K2 后，可进行 DFU 固件升级、更换开机图、管理和写入虚拟 E-Marker（E-Mark）配置。",
   "author": {
     "@type": "Person",
     "name": "Andyshenjx",
@@ -105,7 +106,13 @@
             <details><summary>K2：写入表盘或开机图</summary><div class="details-body"><ol><li>完成编辑并保存所需的背景、布局或开机图。</li><li>完全断电，按住减号键上电，通过电脑 HID 数据口连接 Mac，进入 DFU。</li><li>等待 App 确认 K2 设备身份，核对资源后选择对应写入操作。</li><li>查看任务结果与日志，再按对应资源说明恢复正常使用。</li></ol></div></details>
             <details><summary>C4 / C4L / C5：背景和布局分别写入</summary><div class="details-body"><ol><li>确认固件为 3.0 或更新版本，保存同型号的背景和 .c4cfg 参数。</li><li>完全断电，按住 OK 键上电，连接电脑 HID 数据口，屏幕显示 DFU 后松手。</li><li>由 App 确认设备身份，先写入其中一项。首次使用时，背景和参数都需要写入。</li><li>每项完成后拔线，下一项重新进入 DFU 并检测；已有完整配套资源时，可仅更新修改的一项。</li><li>正常上电进入设备表盘页，长按 OK，在内置表盘和自定义表盘之间切换。</li></ol><p>写入背景不会自动切换当前表盘，仅写图片也不能证明自定义表盘已具备有效参数。</p></div></details>
           </div>
-          <h3>固件与虚拟 E-Marker</h3><p>固件升级和虚拟 E-Marker 设备读写目前限 K2，使用独立的 DFU 身份检查。离线编辑虚拟配置不要求连接设备；虚拟参数不会增加实体线材的承载能力。</p><p>详细操作参阅项目中的<a href="https://github.com/Andyshenjx/WITRN-Studio-Mac/blob/main/Documentation/FIRMWARE.md">固件维护说明</a>与<a href="https://github.com/Andyshenjx/WITRN-Studio-Mac/blob/main/Documentation/EMARKER.md">E-Marker 说明</a>。新增维护路径仍待实机确认，实际开放范围以下载版本为准。</p>
+          <h3 id="k2-maintenance">维简 Studio 支持哪些 K2 维护功能？</h3>
+          <p>维简 Studio 3.11.0 提供以下三项 WITRN K2 维护功能。写入前需进入 DFU 模式并由应用确认 K2 身份。一台 K2 完成过一次 5.8 固件刷写，双遍备份一致，完整读回校验通过。表盘、开机图和虚拟 E-Marker 配置也有单台 K2 写入及读回校验记录。其他硬件和固件版本未测。</p>
+          <ul class="check-list">
+            <li><a href="features.html#firmware">DFU 固件升级</a>　选择本地 .k2 文件，检查固件、备份、刷写并读回校验。支持备份恢复。</li>
+            <li><a href="features.html#startup-image">开机图更换</a>　编辑并写入 235 × 235 的开机画面。它与日常显示的 240 × 240 表盘背景分开保存。</li>
+            <li><a href="features.html#emarker">虚拟 E-Marker（E-Mark）管理</a>　可离线编辑和导入导出配置，也可在 K2 上读取、备份和写入配置。虚拟参数不会增加实体线材的承载能力。</li>
+          </ul>
         </section>
 
         <section class="guide-section" id="troubleshooting" data-toc-section aria-labelledby="troubleshooting-title">
