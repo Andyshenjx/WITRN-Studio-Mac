@@ -1,8 +1,8 @@
 <p align="center"><img src="icon.png" width="120" alt="K2 Studio 图标"></p>
 
-# 维简 Studio Mac 上位机｜WITRN K2 支持 DFU 固件升级、开机图更换和虚拟 E-Marker 管理
+# 维简 Studio Mac 上位机
 
-**WITRN USB 功率表的原生 macOS 上位机**
+WITRN K2 支持 DFU 固件升级、开机图更换和虚拟 E-Marker 管理。
 
 **支持 WITRN K2、U3、C5 等型号。** [查看各型号功能与验证状态](https://andyshenjx.github.io/WITRN-Studio-Mac/compatibility.html)
 
